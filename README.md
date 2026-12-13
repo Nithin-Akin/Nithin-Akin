@@ -28,10 +28,9 @@
 
 ```yaml
 name:      Nithin
-role:      iOS Developer
-focus:     [ Swift, SwiftUI, Clean Architecture ]
-currently: Building & shipping apps
-learning:  Advanced concurrency, system design
+role:      AI Engineer
+focus:     [ GraphRAG, LLM applications, code intelligence ]
+building:  Regora — GraphRAG code intelligence platform
 reach_me:  nithinios16@gmail.com
 ```
 
@@ -41,11 +40,29 @@ reach_me:  nithinios16@gmail.com
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=swift,xcode,git,github,firebase,figma,postman,apple&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,ts,neo4j,redis,docker,git,github&theme=dark" alt="Tech stack" />
 
 </div>
 
-> ✏️ Swap icons in `?i=` with anything from [skillicons.dev](https://skillicons.dev) to match your stack.
+> ✏️ Add more (PyTorch, LangChain, AWS, etc.) by extending `?i=` — full list at [skillicons.dev](https://skillicons.dev).
+
+---
+
+### 🚀 Featured Project
+
+<div align="center">
+
+<a href="https://github.com/Nithin-Akin/Regora">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nithin-Akin&repo=Regora&hide_border=true&bg_color=0d0e12&title_color=8b95f0&text_color=c9d1d9&icon_color=8b95f0" alt="Regora" />
+</a>
+
+</div>
+
+**Regora** — GraphRAG code intelligence: static analysis, Neo4j dependency graphs, semantic search, grounded AI answers and change-impact analysis.
+
+- 🔐 GitHub-authenticated mode with per-user repository ownership (Auth.js + signed gateway headers)
+- 🧪 Backed by backend tests, Playwright E2E and a Dockerised stack
+- 🧱 FastAPI · Next.js · Neo4j · Redis · Docker Compose
 
 ---
 
@@ -79,22 +96,6 @@ reach_me:  nithinios16@gmail.com
 <div align="center">
 
 <img src="https://github-profile-trophy.vercel.app/?username=Nithin-Akin&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub trophies" />
-
-</div>
-
----
-
-### 📌 Featured Projects
-
-<div align="center">
-
-<!-- Replace REPO_NAME with your pinned repos -->
-<a href="https://github.com/Nithin-Akin/REPO_NAME">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nithin-Akin&repo=REPO_NAME&hide_border=true&bg_color=0d0e12&title_color=8b95f0&text_color=c9d1d9&icon_color=8b95f0" />
-</a>
-<a href="https://github.com/Nithin-Akin/REPO_NAME_2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nithin-Akin&repo=REPO_NAME_2&hide_border=true&bg_color=0d0e12&title_color=8b95f0&text_color=c9d1d9&icon_color=8b95f0" />
-</a>
 
 </div>
 
