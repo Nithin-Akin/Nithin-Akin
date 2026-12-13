@@ -44,4 +44,23 @@ reach_me:  nithinios16@gmail.com
 
 </div>
 
+---
 
+### GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Nithin-Akin&show_icons=true&hide_border=true&hide_rank=true&custom_title=GitHub%20Stats&bg_color=0d0e12&title_color=8b95f0&text_color=c9d1d9&icon_color=8b95f0&count_private=true&include_all_commits=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nithin-Akin&layout=compact&hide=html,css&hide_border=true&bg_color=0d0e12&title_color=8b95f0&text_color=c9d1d9" alt="Top languages" />
+
+</div>
+
+---
+
+### Contributions
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/8b95f0/Nithin-Akin" width="720" alt="Contribution calendar" />
+
+</div>
