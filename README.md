@@ -44,23 +44,4 @@ reach_me:  nithinios16@gmail.com
 
 </div>
 
----
 
-### Contributions
-
-<div align="center">
-
-![Total Contributions](https://img.shields.io/badge/TOTAL%20CONTRIBUTIONS-1063-8b95f0?style=for-the-badge&labelColor=0d0e12)
-
-<sub>Includes private and organisation work from a previous role</sub>
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=Nithin-Akin&show_icons=true&hide_border=true&hide_rank=true&custom_title=Public%20GitHub%20Stats&bg_color=0d0e12&title_color=8b95f0&text_color=c9d1d9&icon_color=8b95f0&count_private=true&include_all_commits=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nithin-Akin&layout=compact&hide=html,css&hide_border=true&bg_color=0d0e12&title_color=8b95f0&text_color=c9d1d9" height="165" alt="Top languages" />
-
-<br/><br/>
-
-<img src="./assets/contributions.svg" width="780" alt="Contribution activity" />
-
-</div>
